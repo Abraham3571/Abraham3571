@@ -1,74 +1,141 @@
-<!-- Banner minimalista (puedes cambiar los colores hex o el texto si lo deseas) -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:1e293b&height=160&section=header&text=Abraham%20Alegr%C3%ADa&fontSize=42&fontColor=f8fafc&fontAlignY=45&desc=Full-Stack%20Developer%20%E2%80%A2%20ERP%20%26%20IoT%20Systems&descSize=16&descAlignY=68&descColor=94a3b8" width="100%" alt="Abraham Alegría Banner" />
+  <img src="./banner.svg" width="100%" alt="Abraham Alegría - Full-Stack & IoT Architect" />
+</div>
+
+<div align="center">
+  <a href="https://orionerp.app" target="_blank">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=680&lines=Full-Stack+Engineer+%7C+TypeScript+%26+Python;Arquitecto+de+OrionERP+(Cloud+ERP+Multi-Tenant);Sistemas+de+Estacionamiento+IoT+%7C+ESP32+%2B+Hikvision;Infraestructura%2C+Odoo+Enterprise+%26+Automatizaci%C3%B3n" alt="Typing SVG" />
+  </a>
 </div>
 
 <p align="center">
   <a href="https://orionerp.app" target="_blank">
-    <img src="https://img.shields.io/badge/OrionERP-0f172a?style=flat-square&logo=icloud&logoColor=38bdf8" alt="OrionERP" />
+    <img src="https://img.shields.io/badge/OrionERP-orionerp.app-0F172A?style=for-the-badge&logo=icloud&logoColor=38BDF8" alt="OrionERP" />
   </a>
   <a href="https://cirujanoscomputer.com" target="_blank">
-    <img src="https://img.shields.io/badge/Cirujanos%20Computer-0f172a?style=flat-square&logo=vercel&logoColor=f8fafc" alt="Cirujanos Computer" />
+    <img src="https://img.shields.io/badge/Cirujanos%20Computer-Website-0F172A?style=for-the-badge&logo=vercel&logoColor=F8FAFC" alt="Cirujanos Computer" />
   </a>
   <a href="mailto:abrahamalegria55@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0f172a?style=flat-square&logo=gmail&logoColor=ea4335" alt="Email" />
+    <img src="https://img.shields.io/badge/Contacto-Email-0F172A?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
   </a>
 </p>
 
----
+<br/>
 
-### Sobre mí
+## `01.` Perfil & Enfoque
 
-Desarrollador **Full-Stack** orientado a construir soluciones reales que conectan software empresarial, infraestructura cloud y hardware. Trabajo con múltiples lenguajes y ecosistemas, con especial enfoque en **TypeScript**, **Python** y sistemas de gestión e **IoT**.
+<table>
+  <tr>
+    <td width="55%" valign="top">
+      <h3>Ingeniería de punta a punta</h3>
+      <p>
+        Diseño y construyo sistemas completos donde convergen <b>software empresarial en la nube</b>, <b>automatización con hardware embebido</b> e <b>infraestructura crítica</b>.
+      </p>
+      <ul>
+        <li><b>Cloud ERP &amp; SaaS:</b> Arquitectura de plataformas multi-tenant de alta disponibilidad como <a href="https://orionerp.app"><b>OrionERP</b></a> y ecosistemas <b>Odoo</b>.</li>
+        <li><b>IoT &amp; Control de Acceso:</b> Sistemas de estacionamiento inteligentes con <b>ESP32</b>, <b>Arduino Nano</b>, sensores y cámaras <b>Hikvision</b>.</li>
+        <li><b>Infraestructura &amp; Redes:</b> Despliegue en VPS/Linux, Docker, redes corporativas y soluciones tecnológicas en <a href="https://cirujanoscomputer.com"><b>Cirujanos Computer</b></a>.</li>
+      </ul>
+    </td>
+    <td width="45%" valign="top">
 
-- **ERP & Cloud Systems:** Desarrollo y arquitectura detrás de [**OrionERP**](https://orionerp.app) (ERP multi-tenant con POS bimoneda, inventario multi-almacén y cumplimiento fiscal) e implementaciones en **Odoo**.
-- **IoT & Automatización:** Diseño e integración de **sistemas de estacionamiento automatizados** usando **ESP32**, **Arduino Nano** y dispositivos **Hikvision** (control de acceso, cámaras y telemetría).
-- **Infraestructura & Tecnología:** Cofundador / parte del equipo técnico de [**Cirujanos Computer**](https://cirujanoscomputer.com) — servidores VPS, redes corporativas, desarrollo web y soporte especializado.
+```ts
+const abraham = {
+  role: "Full-Stack & IoT Engineer",
+  core: ["TypeScript", "Python", "C++", "SQL"],
+  platforms: {
+    erp: "orionerp.app",
+    company: "cirujanoscomputer.com",
+  },
+  hardware: ["ESP32", "Arduino Nano", "Hikvision"],
+  focus: "Sistemas escalables, rápidos y conectados al mundo real",
+};
+```
 
----
+  </td>
+  </tr>
+</table>
 
-### Proyectos y Ecosistema
+<br/>
 
-| Proyecto | Descripción | Stack / Enfoque |
-| :--- | :--- | :--- |
-| [**OrionERP**](https://orionerp.app) | Plataforma ERP Cloud multi-tenant: POS bimoneda, Kardex multi-almacén, sincronización de tasas y gestión fiscal. | `TypeScript` `Cloud` `PostgreSQL` `APIs` |
-| [**Cirujanos Computer**](https://cirujanoscomputer.com) | Servicios tecnológicos integrales: desarrollo de software, infraestructura, redes y consultoría IT. | `Web` `Odoo` `Linux / VPS` `Redes` |
-| **Smart Parking & Access Control** | Sistema de control de estacionamientos con hardware embebido y videovigilancia inteligente. | `ESP32` `Arduino Nano` `Hikvision` `C++ / TS` |
+## `02.` Proyectos & Ecosistema
 
----
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🚀 OrionERP Cloud</h3>
+      <p><i>Plataforma ERP multi-tenant orientada a operación comercial y fiscal real.</i></p>
+      <ul>
+        <li>Caja POS Bimoneda y sincronización automática de tasas (BCV).</li>
+        <li>Kardex multi-almacén, facturación y cumplimiento fiscal (SENIAT / IGTF).</li>
+        <li>Arquitectura moderna con foco en velocidad, trazabilidad y APIs.</li>
+      </ul>
+      <p><b>Stack:</b> <code>TypeScript</code> · <code>PostgreSQL</code> · <code>Node.js</code> · <code>Cloud</code></p>
+      <a href="https://orionerp.app">🌐 Visitar orionerp.app →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🅿️ Smart Parking &amp; Access IoT</h3>
+      <p><i>Automatización física y digital para control vehicular y estacionamientos.</i></p>
+      <ul>
+        <li>Controladores embebidos con <b>ESP32</b> y <b>Arduino Nano</b>.</li>
+        <li>Integración con cámaras y terminales <b>Hikvision</b> (LPR / barreras).</li>
+        <li>Telemetría en tiempo real, validación de tickets y cobro conectado a ERP.</li>
+      </ul>
+      <p><b>Stack:</b> <code>ESP32</code> · <code>Arduino</code> · <code>Hikvision ISAPI</code> · <code>TS/Python</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💻 Cirujanos Computer C.A.</h3>
+      <p><i>Soluciones tecnológicas integrales para empresas y comercios.</i></p>
+      <ul>
+        <li>Desarrollo de software a medida e implementación <b>Odoo</b>.</li>
+        <li>Administración de servidores VPS, redes corporativas y seguridad.</li>
+        <li>Consultoría IT, diseño de interfaces UI/UX y soporte especializado.</li>
+      </ul>
+      <p><b>Stack:</b> <code>Odoo</code> · <code>Linux</code> · <code>Redes</code> · <code>Web</code></p>
+      <a href="https://cirujanoscomputer.com">🌐 Visitar cirujanoscomputer.com →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚙️ Módulos Odoo &amp; Automatización</h3>
+      <p><i>Extensiones empresariales, dashboards y pipelines de datos.</i></p>
+      <ul>
+        <li>Módulos personalizados de estadísticas, helpdesk y temas corporativos.</li>
+        <li>Auditorías de costos, inventarios y reportes automatizados.</li>
+        <li>Integración entre servicios externos, bots y bases de datos.</li>
+      </ul>
+      <p><b>Stack:</b> <code>Python</code> · <code>OWL / JS</code> · <code>PostgreSQL</code> · <code>XML</code></p>
+    </td>
+  </tr>
+</table>
 
-### Tech Stack
+<br/>
 
-**Lenguajes principales**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-1e293b?style=flat-square&logo=typescript&logoColor=3178c6)
-![Python](https://img.shields.io/badge/Python-1e293b?style=flat-square&logo=python&logoColor=ffd43b)
-![JavaScript](https://img.shields.io/badge/JavaScript-1e293b?style=flat-square&logo=javascript&logoColor=f7df1e)
-![C++](https://img.shields.io/badge/C%2FC%2B%2B-1e293b?style=flat-square&logo=cplusplus&logoColor=00599c)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1e293b?style=flat-square&logo=postgresql&logoColor=4169e1)
-
-**Frameworks, Plataformas & Hardware**
-
-![Node.js](https://img.shields.io/badge/Node.js-1e293b?style=flat-square&logo=nodedotjs&logoColor=339933)
-![React](https://img.shields.io/badge/React%20%2F%20Next.js-1e293b?style=flat-square&logo=nextdotjs&logoColor=ffffff)
-![Odoo](https://img.shields.io/badge/Odoo-1e293b?style=flat-square&logo=odoo&logoColor=a24689)
-![Docker](https://img.shields.io/badge/Docker-1e293b?style=flat-square&logo=docker&logoColor=2496ed)
-![Linux](https://img.shields.io/badge/Linux%20%2F%20VPS-1e293b?style=flat-square&logo=linux&logoColor=fcc624)
-![ESP32](https://img.shields.io/badge/ESP32%20%2F%20Arduino-1e293b?style=flat-square&logo=espressif&logoColor=e7352c)
-
----
-
-### Actividad en GitHub
-
-> ⚠️ **Nota antes de guardar:** Reemplaza `TU_USUARIO` en los dos enlaces de abajo por tu nombre de usuario exacto de GitHub (por ejemplo, `abrahamalegria`).
+## `03.` Stack Tecnológico
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=transparent&hide_border=true&title_color=38bdf8&icon_color=38bdf8&text_color=94a3b8" alt="GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=transparent&hide_border=true&title_color=38bdf8&text_color=94a3b8" alt="Top Languages" />
+  <img src="https://skillicons.dev/icons?i=ts,py,js,cpp,nodejs,react,nextjs,postgres,docker,linux,nginx,arduino,git,vscode&perline=7" alt="Tech Stack" />
+</div>
+
+<br/>
+
+## `04.` Analítica & Actividad en GitHub
+
+<div align="center">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Abraham3571&theme=tokyonight" alt="Resumen y Gráfica de Actividad" />
+</div>
+
+<div align="center">
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=Abraham3571&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1424&title_color=38BDF8&icon_color=818CF8&text_color=CBD5E1" alt="GitHub Stats" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abraham3571&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1424&title_color=38BDF8&text_color=CBD5E1" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Abraham3571&theme=tokyonight&hide_border=true&background=0D1424&ring=38BDF8&fire=818CF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
 </div>
 
 ---
 
-<p align="center">
-  <sub>Construyendo software sólido y sistemas conectados · <a href="mailto:abrahamalegria55@gmail.com">abrahamalegria55@gmail.com</a></sub>
-</p>
+<div align="center">
+  <sub><b>Abraham Alegría</b> · Caracas, Venezuela · <a href="mailto:abrahamalegria55@gmail.com">abrahamalegria55@gmail.com</a></sub>
+</div>

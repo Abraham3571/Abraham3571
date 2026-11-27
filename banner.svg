@@ -1,0 +1,73 @@
+<svg width="100%" height="220" viewBox="0 0 1200 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#0D1424"/>
+      <stop offset="100%" stop-color="#090E1A"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#38BDF8" stop-opacity="0.9"/>
+      <stop offset="70%" stop-color="#818CF8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(220 110) rotate(90) scale(160 280)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 110) rotate(90) scale(160 260)">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <!-- Base -->
+  <rect width="1200" height="220" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="220" rx="16" fill="url(#grid)"/>
+  <rect width="1200" height="220" rx="16" fill="url(#glowLeft)"/>
+  <rect width="1200" height="220" rx="16" fill="url(#glowRight)"/>
+
+  <!-- Subtle Border -->
+  <rect x="0.75" y="0.75" width="1198.5" height="218.5" rx="15.25" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Top & Bottom Accent Lines -->
+  <rect x="80" y="0" width="1040" height="2" fill="url(#accentGrad)"/>
+  <rect x="180" y="218" width="840" height="2" fill="url(#accentGrad)" opacity="0.6"/>
+
+  <!-- Decorative Tech Nodes (Right Side) -->
+  <g opacity="0.55">
+    <circle cx="1030" cy="68" r="3" fill="#38BDF8"/>
+    <circle cx="1095" cy="96" r="2.5" fill="#818CF8"/>
+    <circle cx="1055" cy="148" r="3" fill="#38BDF8"/>
+    <circle cx="1125" cy="132" r="2" fill="#94A3B8"/>
+    <path d="M1030 68 L1095 96 L1055 148 L1125 132" stroke="#334155" stroke-width="1.2" fill="none"/>
+    <path d="M980 110 L1030 68" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.4" stroke-dasharray="4 4"/>
+    <rect x="960" y="54" width="180" height="112" rx="12" stroke="#1E293B" stroke-width="1" fill="#0F172A" fill-opacity="0.35"/>
+    <text x="978" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#64748B">&lt;system_status&gt;</text>
+    <text x="978" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#38BDF8">ERP · Cloud · IoT</text>
+    <text x="978" y="126" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#94A3B8">TypeScript / Python</text>
+    <text x="978" y="146" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#64748B">&lt;/system_status&gt;</text>
+  </g>
+
+  <!-- Status Pill -->
+  <g transform="translate(64, 46)">
+    <rect width="232" height="26" rx="13" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="16" cy="13" r="4" fill="#22C55E">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="28" y="17" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="600" letter-spacing="0.8" fill="#CBD5E1">FULL-STACK &amp; IOT ARCHITECT</text>
+  </g>
+
+  <!-- Name -->
+  <text x="64" y="124" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="48" font-weight="800" letter-spacing="-1" fill="#F8FAFC">
+    Abraham Alegría
+  </text>
+
+  <!-- Subtitle -->
+  <text x="66" y="160" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="17" font-weight="400" fill="#94A3B8">
+    Software Empresarial (<tspan fill="#38BDF8" font-weight="600">OrionERP</tspan>) · Infraestructura (<tspan fill="#E2E8F0" font-weight="500">Cirujanos Computer</tspan>) · Hardware &amp; Visión (<tspan fill="#818CF8" font-weight="600">ESP32 / Hikvision</tspan>)
+  </text>
+</svg>
